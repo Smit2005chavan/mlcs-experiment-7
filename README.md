@@ -36,15 +36,22 @@ The original experiment reports 100% accuracy, F1, and ROC-AUC for all five clas
 
 For a stronger assessment, evaluate against a temporally later or independently sourced dataset, deduplicate across splits, inspect feature leakage, and report per-class confusion matrices and confidence intervals.
 
-## Repository workflow
+## Run
+
+Install the dependencies:
 
 ```bash
 pip install requests pandas openpyxl scikit-learn
-python scraper.py
-python mlcs_exp7_pipeline.py
 ```
 
-Keep the balanced workbook in the same directory as the pipeline script, as expected by the documented workflow.
+Run the actual files in the repository:
+
+```bash
+python "URL scrape code.py"
+python "URL techniques pipelines.py"
+```
+
+The second script expects the balanced workbook `urls_balanced.xlsx` in its working directory.
 
 ## Outputs
 
