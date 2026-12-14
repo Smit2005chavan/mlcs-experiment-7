@@ -1,4 +1,6 @@
-# MLCS Experiment 7 — Malicious URL Detection
+# Malicious URL Detection Pipeline
+
+**MLCS Experiment 07** · Machine Learning for Cyber Security
 
 A defensive machine-learning lab project that builds a pipeline for collecting, preprocessing, featurising, and classifying URLs as **malicious** or **benign**.
 
